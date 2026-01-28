@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+install/
+log/
+
+# ROS
+*.bag
+*.db3
+*.mcap
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Large data files
+data/*.bag
+data/*.db3
+!data/README.md
+
+# Data files (too large for git)
+data/isaac_ros_nova/
+data/tum_stereo.bag
+data/sample_bag
